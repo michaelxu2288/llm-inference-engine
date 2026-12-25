@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.env
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# benchmark and eval outputs
+bench_results/current/
+bench_results/pareto/
+eval_results/
+*.nsys-rep
+*.sqlite
+
+# downloaded, see doc/bench_online.md
+traces/AzureLLMInferenceTrace_conv.csv

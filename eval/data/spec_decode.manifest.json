@@ -1,0 +1,46 @@
+{
+  "schema": "illm-spec-prompts-v1",
+  "rows": 88,
+  "categories": {
+    "mtbench/writing": 10,
+    "mtbench/roleplay": 10,
+    "mtbench/reasoning": 10,
+    "mtbench/math": 10,
+    "mtbench/coding": 10,
+    "mtbench/extraction": 10,
+    "mtbench/stem": 10,
+    "mtbench/humanities": 10,
+    "long/context-2048": 4,
+    "long/context-4096": 4
+  },
+  "smoke_ids": [
+    "mtbench-81",
+    "mtbench-91",
+    "mtbench-101",
+    "mtbench-111",
+    "mtbench-121",
+    "mtbench-131",
+    "mtbench-141",
+    "mtbench-151"
+  ],
+  "dataset_sha256": "9e511757e884ef56d64a13edc4dd2e8e25eb92442eb722cd20e767e65546e280",
+  "builder_sha256": "d98d35c1921e79feea90c122cd3cce820131938b3ebf0455282961bb5ff31d64",
+  "upstream": {
+    "revision": "b494d0c6b4e7935f1764f8439e75da3e66beccc7",
+    "sha256": "119565adbab82227089cefdb44c8d7e2cf04dc0a0ec233634c82e7d4e2a944f7",
+    "url": "https://raw.githubusercontent.com/lm-sys/FastChat/b494d0c6b4e7935f1764f8439e75da3e66beccc7/fastchat/llm_judge/data/mt_bench/question.jsonl",
+    "license_url": "https://raw.githubusercontent.com/lm-sys/FastChat/b494d0c6b4e7935f1764f8439e75da3e66beccc7/LICENSE",
+    "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "long_prompt_tokenizer": "Qwen/Qwen3-30B-A3B-FP8@d206ba732169f29bb77fbf80fc2c4b81d4d30782",
+  "long_prompt_tokens_with_chat_template": {
+    "long-2048-1": 2005,
+    "long-2048-2": 2006,
+    "long-2048-3": 2007,
+    "long-2048-4": 2008,
+    "long-4096-1": 4030,
+    "long-4096-2": 4030,
+    "long-4096-3": 4031,
+    "long-4096-4": 4032
+  }
+}

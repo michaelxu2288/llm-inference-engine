@@ -1,0 +1,16 @@
+{
+  "builder": "traces/prepare_prompt_corpus.py",
+  "dataset": "HuggingFaceH4/ultrachat_200k",
+  "dataset_config": "default",
+  "dataset_license": "MIT",
+  "dataset_revision": "8049631c405ae6576f93f445c6b8166f76f5505a",
+  "dataset_split": "train_sft",
+  "max_observed_prompt_tokens": 2785,
+  "max_prompt_tokens": 3968,
+  "min_prompt_tokens": 17,
+  "num_prompts": 256,
+  "schema_version": 1,
+  "sha256": "14897a22e6e01b07a26b0b4b5e20afd119671ac5fa9708fa82fec9fb54ba4d2c",
+  "tokenizer": "Qwen/Qwen3-30B-A3B-FP8",
+  "tokenizer_revision": "d206ba732169f29bb77fbf80fc2c4b81d4d30782"
+}
